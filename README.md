@@ -71,10 +71,3 @@ src/main/resources/
   static/index.html             tela
 ```
 
-## Limitações conhecidas e próximos passos
-
-- Os horários (9h às 17h, de hora em hora) estão fixos no código e na tela.
-- O token de login não expira e fica no `localStorage` do navegador.
-- Sem recuperação de senha.
-- Em produção: usar HTTPS, trocar o login do dono, migrar para PostgreSQL online e fazer backup do banco.
-- O projeto foi escrito sem execução de testes; valide o fluxo completo (cadastro, login, serviços, agendamento) antes de usar.
